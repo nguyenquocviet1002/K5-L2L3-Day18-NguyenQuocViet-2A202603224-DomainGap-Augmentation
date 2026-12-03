@@ -1,0 +1,10 @@
+{
+  "note": "Dùng augmentation nâng cao (mosaic=0.5, mixup=0.1) kết hợp fliplr=0.5 để cải thiện khả năng tổng quát hóa.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5, "mixup": 0.1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

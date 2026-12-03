@@ -1,0 +1,10 @@
+{
+  "note": "Giảm số ảnh mô phỏng xuống 100 để so sánh tác động của tỷ lệ dữ liệu tổng hợp với thu1.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
